@@ -1,6 +1,6 @@
 # ST-CLNM-Ensemble: Swin Transformer Ensemble for Central Lymph Node Metastasis Prediction in Papillary Thyroid Carcinoma
 
-[![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.8-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-red.svg)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
